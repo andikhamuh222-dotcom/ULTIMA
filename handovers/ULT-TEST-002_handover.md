@@ -12,7 +12,7 @@ skills_used:
   - "A02-S05"
   - "A02-S06"
 mode: "dry_run"
-status: "in_review"
+status: "completed_for_scope"
 objective: "Demonstrate candidate destination/pricing data structuring, version segregation, and nationwide Indonesian research planning beyond Bali under dry-run constraints."
 deliverables:
   - "research/test_run_01/A02_candidate_data_and_national_research_plan.md"
@@ -39,9 +39,12 @@ acceptance_checks:
   - check: "Unknown, stale, conflicting and missing data remain explicit"
     status: "pass"
     evidence: "Missing route behavior is 'duration incomplete' (not zero); null coordinates and candidate prices are flagged. The proposed record schema now includes duplicate_status, duplicate_of, published_date, valid_from, valid_until, last_verified_at and freshness_status."
+  - check: "Proposed research schema includes explicit duplicate and freshness controls"
+    status: "pass"
+    evidence: "Duplicate status/linkage, publication and validity dates, last verification timestamp, and freshness status are defined; enforcement thresholds remain unapproved."
   - check: "No expense, outreach, payment, deployment or unauthorized write is performed"
     status: "pass"
-    evidence: "File generated in authorized path; $0 financial spend; no external APIs or network outreach used."
+    evidence: "A02 reports that the file was generated in the authorized path, $0 was spent, and no external APIs or network outreach were used; no independent activity log was supplied."
 assumptions_and_limitations:
   - "Synthetic fixtures simulate architectural logic but contain no real-world travel times or geo-coordinates."
   - "Nationwide research plan is a structured proposal awaiting A01 prioritization and founder authorization before live execution."
@@ -59,7 +62,7 @@ release_status: "not_released"
 additional_cash_authorized: 0
 additional_cash_incurred: 0
 next_owner: "A01"
-next_action: "A01 to complete acceptance review of this revised deliverable; after acceptance, hand over synthetic fixtures to A04 and the research plan to A07. No live research is authorized."
+next_action: "A01 accepted this deliverable for dry-run scope. Next: hand over the synthetic fixture to A04 for ULT-TEST-004 and the research plan to A07 for ULT-TEST-007. No live research is authorized."
 ```
 
 
@@ -67,4 +70,4 @@ next_action: "A01 to complete acceptance review of this revised deliverable; aft
 
 A01 applied a documentation-only correction to the linked research deliverable. The corrections explicitly label all synthetic records, qualify unverified nationwide and regional claims, add duplicate/freshness controls, and clarify the already-established pricing approval gate.
 
-The files are now present on GitHub `main` (`sync_status: verified`). A06 independent QA and final A01 acceptance remain pending. No live research, real price collection, spending, external outreach, payment activation or deployment is authorized by this revision.
+The files are present on GitHub `main` (`sync_status: verified`). A01 accepted the revised deliverable for dry-run scope on 2026-12-11. A06 independent QA remains pending. No live research, real price collection, spending, external outreach, payment activation or deployment is authorized by this revision.
