@@ -337,7 +337,7 @@ skills_used:
   - "A02-S05"
   - "A02-S06"
 mode: "dry_run"
-status: "in_review"
+status: "completed_for_scope"
 objective: "Demonstrate candidate destination/pricing data structuring, version segregation, and nationwide Indonesian research planning beyond Bali under dry-run constraints."
 deliverables:
   - "research/test_run_01/A02_candidate_data_and_national_research_plan.md"
@@ -384,7 +384,7 @@ release_status: "not_released"
 additional_cash_authorized: 0
 additional_cash_incurred: 0
 next_owner: "A01"
-next_action: "A01 to complete acceptance review of this revised deliverable; after acceptance, hand over synthetic fixtures to A04 and the research plan to A07. No live research is authorized."
+next_action: "A01 accepted this deliverable for dry-run scope. Next: hand over the synthetic fixture to A04 for ULT-TEST-004 and the research plan to A07 for ULT-TEST-007. No live research is authorized."
 ```
 
 
@@ -397,4 +397,4 @@ A01 applied this documentation revision after the initial review:
 - Added duplicate detection, source publication/validity dates, last-verification timestamps and freshness-status fields to the proposed research schema and QA checklist.
 - Clarified that the founder-approved pricing approval sequence is already established; only new operational details require further review.
 
-This is a documentation-only revision. It does not contain live market research, real price collection, pricing approval, production data, payment activation or deployment. A06 independent QA and final A01 acceptance remain separate review steps.
+This is a documentation-only revision. It does not contain live market research, real price collection, pricing approval, production data, payment activation or deployment. A01 accepted the revised deliverable for dry-run scope on 2026-12-11; A06 independent QA remains pending.
